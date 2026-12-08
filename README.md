@@ -16,6 +16,8 @@ X運用・コンテンツ制作・動画づくりで実際に使っているも�
 | [brand-voice](skills/brand-voice/SKILL.md) | 自分の文体・トーンを定義して、生成文の「らしさ」を固定 |
 | [avoid-ai-writing](skills/avoid-ai-writing/SKILL.md) | AI特有の言い回しを検出して、人間の文章に寄せる本格ガイド |
 | [article-writing](skills/article-writing/SKILL.md) | 長文記事（X長文・note）の構成と執筆 |
+| [growth-hacker](skills/growth-hacker/SKILL.md) | AARRRフレームワークと週次実験で発信を伸ばす |
+| [personal-branding](skills/personal-branding/SKILL.md) | ポジショニングと発信の柱（3 pillars）を設計 |
 
 ### 制作
 
@@ -23,6 +25,12 @@ X運用・コンテンツ制作・動画づくりで実際に使っているも�
 |---|---|
 | [infographic-designer](skills/infographic-designer/SKILL.md) | 図解・インフォグラフィックの設計 |
 | [storyboard-artist](skills/storyboard-artist/SKILL.md) | 動画の絵コンテ（ショット設計） |
+| [video-editor](skills/video-editor/SKILL.md) | カットの繋ぎ、J/Lカットなどの編集判断 |
+| [video-pro](skills/video-pro/SKILL.md) | 動画制作の技術基準（音量 -14 LUFS など） |
+| [audio-pro](skills/audio-pro/SKILL.md) | 音が小さい・途切れる問題の対策と音楽設計 |
+| [ai-video-prompts](skills/ai-video-prompts/SKILL.md) | 動画生成プロンプトの型と実例集（本体のみ収録。プロンプト実例ファイル一式は出典 repo 参照） |
+| [ai-image-prompting](skills/ai-image-prompting/SKILL.md) | 画像生成のプロンプト設計とキャラ一貫性の保ち方 |
+| [viral-animation-prompting](skills/viral-animation-prompting/SKILL.md) | Canvas / SVG / Three.js 系アニメーションの型 |
 
 ## 実践ワークフロー
 
