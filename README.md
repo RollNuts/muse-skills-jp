@@ -1,0 +1,56 @@
+# muse-skills-jp
+
+日本語でそのまま使える、Muse（Meta のパーソナルAIエージェント）向けスキル集です。
+X運用・コンテンツ制作・動画づくりで実際に使っているものだけを厳選し、実践ワークフローと一緒に公開しています。
+
+> スキルとは「Muse に渡す、プロの仕事マニュアル」。一度渡せば、毎回ゼロから指示しなくても同じ品質で仕事をしてくれます。
+
+## 収録スキル
+
+### 発信・文章
+
+| スキル | 何ができるか |
+|---|---|
+| [content-engine](skills/content-engine/SKILL.md) | 1つのネタを X / note / ショート動画など各プラットフォーム向けに展開 |
+| [social-media-manager](skills/social-media-manager/SKILL.md) | 投稿カレンダー設計とエンゲージメント運用 |
+| [brand-voice](skills/brand-voice/SKILL.md) | 自分の文体・トーンを定義して、生成文の「らしさ」を固定 |
+| [avoid-ai-writing](skills/avoid-ai-writing/SKILL.md) | AI特有の言い回しを検出して、人間の文章に寄せる本格ガイド |
+| [article-writing](skills/article-writing/SKILL.md) | 長文記事（X長文・note）の構成と執筆 |
+
+### 制作
+
+| スキル | 何ができるか |
+|---|---|
+| [infographic-designer](skills/infographic-designer/SKILL.md) | 図解・インフォグラフィックの設計 |
+| [storyboard-artist](skills/storyboard-artist/SKILL.md) | 動画の絵コンテ（ショット設計） |
+
+## 実践ワークフロー
+
+- [フレームチェイニング動画術](workflows/frame-chaining-video.md) — 10秒生成を繋いで「ワンテイク風」の長尺動画を作る方法。前のクリップの最終フレームを次の開始フレームにし、画風ブロックを固定して、街や世界観のドリフトを抑える実践ノウハウ。
+
+## 使い方
+
+1. 使いたいスキルの `SKILL.md` を開く
+2. 内容を確認する（**ここ大事**。下記のセキュリティ参照）
+3. Muse とのチャットに内容を渡す／カスタムスキルとして保存する
+
+## セキュリティについて
+
+公開スキルは便利ですが、出所不明のものを無確認で使うのは危険です。
+この repo のスキルは、公開前に全ファイルを通読し、以下が**含まれていないこと**を確認しています。
+
+- 外部サーバーへのデータ送信・アップロードの指示
+- 認証情報（トークン・パスワード・APIキー）を扱う指示
+- 個人情報を収集・転送する指示
+
+自分でスキルを取り込むときも、同じ確認をおすすめします。
+
+## 出典とライセンス
+
+- 収録スキルは [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) から厳選・収録したもので、各スキルの著作権は原著者に帰属します（詳細は [NOTICE](NOTICE.md)）。
+- `workflows/` 以下のオリジナルコンテンツは MIT ライセンスで公開します。
+
+## 作者
+
+RollNuts（[@Veripsa](https://x.com/Veripsa)）— 個人開発・投資・ちょっとした創作。
+気に入ったらスターをもらえると励みになります。
