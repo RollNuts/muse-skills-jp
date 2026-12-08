@@ -31,10 +31,15 @@ X運用・コンテンツ制作・動画づくりで実際に使っているも�
 | [ai-video-prompts](skills/ai-video-prompts/SKILL.md) | 動画生成プロンプトの型と実例集（本体のみ収録。プロンプト実例ファイル一式は出典 repo 参照） |
 | [ai-image-prompting](skills/ai-image-prompting/SKILL.md) | 画像生成のプロンプト設計とキャラ一貫性の保ち方 |
 | [viral-animation-prompting](skills/viral-animation-prompting/SKILL.md) | Canvas / SVG / Three.js 系アニメーションの型 |
+| [hyperframes](skills/hyperframes/SKILL.md) | HTML/CSS/JS で組んでそのまま動画化するモーショングラフィックス |
+| [remotion](skills/remotion/SKILL.md) | React ベースの動画量産とタイムライン制御 |
+| [manim](skills/manim/SKILL.md) | 数式・図解・科学解説アニメーション |
+| [motion-design](skills/motion-design/SKILL.md) | ディズニー12原則など、動きの演出ルール集 |
 
 ## 実践ワークフロー
 
 - [フレームチェイニング動画術](workflows/frame-chaining-video.md) — 10秒生成を繋いで「ワンテイク風」の長尺動画を作る方法。前のクリップの最終フレームを次の開始フレームにし、画風ブロックを固定して、街や世界観のドリフトを抑える実践ノウハウ。
+- [動画制作パイプライン](workflows/video-production-pipeline.md) — 生成AIとコードの使い分け、企画→Skill→エンジン→音ハメの4段階フロー、検品と制作ログの運用。
 
 ## 使い方
 
