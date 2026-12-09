@@ -1,7 +1,9 @@
 # muse-skills-jp
 
+> **In English:** A curated collection of practical skills for Muse (Meta's personal AI agent), ready to use in Japanese. All 23 skills are hand-picked from public repositories, security-checked before inclusion (no data exfiltration, no credential handling), and actually used in day-to-day X posting, content creation, video production, and Obsidian note management. Each skill below links to its `SKILL.md`.
+
 日本語でそのまま使える、Muse（Meta のパーソナルAIエージェント）向けスキル集です。
-X運用・コンテンツ制作・動画づくりで実際に使っているものだけを厳選し、実践ワークフローと一緒に公開しています。
+X運用・コンテンツ制作・動画づくり・ノート管理で実際に使っているものだけを厳選し、全23スキルを実践ワークフローと一緒に公開しています。
 
 > スキルとは「Muse に渡す、プロの仕事マニュアル」。一度渡せば、毎回ゼロから指示しなくても同じ品質で仕事をしてくれます。
 
@@ -35,6 +37,15 @@ X運用・コンテンツ制作・動画づくりで実際に使っているも�
 | [remotion](skills/remotion/SKILL.md) | React ベースの動画量産とタイムライン制御 |
 | [manim](skills/manim/SKILL.md) | 数式・図解・科学解説アニメーション |
 | [motion-design](skills/motion-design/SKILL.md) | ディズニー12原則など、動きの演出ルール集 |
+| [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Muse 内置動画の実戦ワークフロー：六段式プロンプト＋多段連結＋抽帧検証（失敗ケース集つき） |
+
+### ノート・知識管理
+
+| スキル | 何ができるか |
+|---|---|
+| [obsidian-markdown](skills/obsidian-markdown/SKILL.md) | Obsidian Flavored Markdown（wikilink・埋め込み・コールアウト・プロパティ）の正確な記法 |
+| [obsidian-bases](skills/obsidian-bases/SKILL.md) | Obsidian Bases（.base ファイル）のビュー・フィルター・数式の設計 |
+| [json-canvas](skills/json-canvas/SKILL.md) | JSON Canvas（.canvas ファイル）のノード・エッジ・グループの作成と編集 |
 
 ## 実践ワークフロー
 
@@ -60,7 +71,7 @@ X運用・コンテンツ制作・動画づくりで実際に使っているも�
 
 ## 出典とライセンス
 
-- 収録スキルは [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) から厳選・収録したもので、各スキルの著作権は原著者に帰属します（詳細は [NOTICE](NOTICE.md)）。
+- 収録スキルは [aicodedecode/awesome-muse-skills](https://github.com/aicodedecode/awesome-muse-skills) を中心に、複数の公開リポジトリから厳選・収録したもので、各スキルの著作権は原著者に帰属します（詳細は [NOTICE](NOTICE.md)）。
 - `workflows/` 以下のオリジナルコンテンツは MIT ライセンスで公開します。
 
 ## 作者

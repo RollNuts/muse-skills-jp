@@ -11,6 +11,20 @@
   - 例: `avoid-ai-writing` は https://github.com/conorbronsdon/avoid-ai-writing 由来です。
 - 収録にあたって、外部送信・認証情報の取り扱い・個人情報の収集に関する指示が含まれていないことを確認しています。
 
+## muse-video-prompt について
+
+`skills/muse-video-prompt/` は上記とは別の出典で、
+[masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill)
+（MIT License）から収録したものです。著作権は原著者に帰属します。
+同梱の `bin/extract_frames.py` はローカルの ffprobe / ffmpeg だけを呼ぶ
+抽帧スクリプトで、ネットワーク通信や認証情報の取り扱いはありません。
+
+## Obsidian 系スキルについて
+
+`skills/obsidian-markdown/`、`skills/obsidian-bases/`、`skills/json-canvas/` は
+公式リポジトリ [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills)
+（MIT License）から収録したものです。著作権は原著者に帰属します。
+
 ## オリジナルコンテンツについて
 
 `workflows/` 以下および本リポジトリの README など、RollNuts が作成したコンテンツは
