@@ -42,3 +42,21 @@ MIT License で公開します（LICENSE ファイル参照）。
 [nyanshiba/muse-tan](https://github.com/nyanshiba/muse-tan)
 （MIT License）から収録したものです。著作権は原著者に帰属します。
 読み取りは公開投稿に対する未認証のHTTPSリクエストのみで、ログイン情報や認証情報は扱いません。
+
+## humanizer-ja について
+
+`skills/humanizer-ja/` は
+[gonta223/humanizer-ja](https://github.com/gonta223/humanizer-ja)
+（MIT License）から収録したものです。著作権は原著者に帰属します
+（同梱の LICENSE 参照。英語版 blader/humanizer にインスパイアされた
+日本語版実装です）。
+
+## antislop-ui / antislop-copywriting について
+
+`skills/antislop-ui/` と `skills/antislop-copywriting/` は
+[miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop)
+（MIT License）から収録したものです。著作権は原著者に帰属します。
+`antislop-ui/references/` の2ファイルは
+[addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills)
+（MIT License）を翻案したもので、同梱の LICENSE-web-quality-skills が
+適用されます。
