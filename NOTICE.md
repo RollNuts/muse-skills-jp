@@ -29,3 +29,16 @@
 
 `workflows/` 以下および本リポジトリの README など、RollNuts が作成したコンテンツは
 MIT License で公開します（LICENSE ファイル参照）。
+
+## animated-short-film について
+
+`skills/animated-short-film/` は
+[sonlovinbot-team/Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film)
+（MIT License）から収録したものです。著作権は原著者に帰属します。
+
+## x_post_fetch について
+
+`skills/x_post_fetch/` は
+[nyanshiba/muse-tan](https://github.com/nyanshiba/muse-tan)
+（MIT License）から収録したものです。著作権は原著者に帰属します。
+読み取りは公開投稿に対する未認証のHTTPSリクエストのみで、ログイン情報や認証情報は扱いません。

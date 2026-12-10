@@ -1,9 +1,9 @@
 # muse-skills-jp
 
-> **In English:** A curated collection of practical skills for Muse (Meta's personal AI agent), ready to use in Japanese. All 23 skills are hand-picked from public repositories, security-checked before inclusion (no data exfiltration, no credential handling), and actually used in day-to-day X posting, content creation, video production, and Obsidian note management. Each skill below links to its `SKILL.md`.
+> **In English:** A curated collection of practical skills for Muse (Meta's personal AI agent), ready to use in Japanese. All 25 skills are hand-picked from public repositories, security-checked before inclusion (no data exfiltration, no credential handling), and actually used in day-to-day X posting, content creation, video production, and Obsidian note management. Each skill below links to its `SKILL.md`.
 
 日本語でそのまま使える、Muse（Meta のパーソナルAIエージェント）向けスキル集です。
-X運用・コンテンツ制作・動画づくり・ノート管理で実際に使っているものだけを厳選し、全23スキルを実践ワークフローと一緒に公開しています。
+X運用・コンテンツ制作・動画づくり・ノート管理で実際に使っているものだけを厳選し、全25スキルを実践ワークフローと一緒に公開しています。
 
 > スキルとは「Muse に渡す、プロの仕事マニュアル」。一度渡せば、毎回ゼロから指示しなくても同じ品質で仕事をしてくれます。
 
@@ -20,6 +20,7 @@ X運用・コンテンツ制作・動画づくり・ノート管理で実際に�
 | [article-writing](skills/article-writing/SKILL.md) | 長文記事（X長文・note）の構成と執筆 |
 | [growth-hacker](skills/growth-hacker/SKILL.md) | AARRRフレームワークと週次実験で発信を伸ばす |
 | [personal-branding](skills/personal-branding/SKILL.md) | ポジショニングと発信の柱（3 pillars）を設計 |
+| [x_post_fetch](skills/x_post_fetch/SKILL.md) | Xの投稿・スレッド・長文記事をリンクから読み取る（読み取りコネクタとセットで使用） |
 
 ### 制作
 
@@ -38,6 +39,7 @@ X運用・コンテンツ制作・動画づくり・ノート管理で実際に�
 | [manim](skills/manim/SKILL.md) | 数式・図解・科学解説アニメーション |
 | [motion-design](skills/motion-design/SKILL.md) | ディズニー12原則など、動きの演出ルール集 |
 | [muse-video-prompt](skills/muse-video-prompt/SKILL.md) | Muse 内置動画の実戦ワークフロー：六段式プロンプト＋多段連結＋抽帧検証（失敗ケース集つき） |
+| [animated-short-film](skills/animated-short-film/SKILL.md) | 短編アニメ映画の制作工程全体（企画・キャラシート・絵コンテ・生成・組み立て）の大型ワークフロー |
 
 ### ノート・知識管理
 
